@@ -1,0 +1,18 @@
+Ethernet 
++ công nghệ liên kết lớp 2 (link layer)
++ không kết nối, không tin cậy: không bắt tay giữa các NIC, không nhận ACK giữa các NIC
++ Ethernet 802.3
++ Wifi 802.11 
+
+Bus: cáp đồng trục
+
+Star: các host kết nối vào một điểm -> switch
+
+Switch
++ là thiết bị tầng liên kết
++ truyền hai chiều hoàn toàn
++ mỗi liên kết là một miền xung đột riêng
++ học từ MAC nguồn
+
+Để phân mạng thành các mạng cục bộ (miền quảng bá) nhỏ hơn thì cần thiết bị mạng lớp 3 (router)
+Mỗi đường nối giữa các switch, từ switch đến router hoặc switch đến host là một miền đụng độ
