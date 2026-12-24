@@ -444,3 +444,22 @@ efficiency = 1 / (1 + 5·t_prop / t_trans)
 17. Giữa các VLAN phải đi qua **router (định tuyến)**.
 18. 802.1Q thêm **4 byte**: TPID **0x8100** + VLAN ID **12 bit** + priority **3 bit**; **CRC tính lại**.
 19. Thứ tự yêu cầu web: **DHCP → ARP → DNS → TCP → HTTP**.
+
+## 13. Cách làm các dạng bài tập
+### Đếm miền quảng bá
+
+Số miền quảng bá = số cổng router đang nối vào mạng, nếu không có VLAN và mỗi cổng router nối vào một mạng riêng.
+
+Cách nhìn hình: xóa router đi, hình còn bao nhiêu cụm rời nhau thì có bấy nhiêu miền quảng bá.
+
+Hai router nối trực tiếp với nhau: đoạn dây giữa chúng cũng là 1 miền quảng bá.
+Không có router: mỗi cụm nối liền nhau là 1 miền.
+Switch có chia VLAN: mỗi VLAN là 1 miền quảng bá.
+
+### Đếm miền đụng độ
+
+Số miền đụng độ = số đoạn dây, trong đó hub và mọi dây cắm vào nó gộp lại thành 1.
+
+Khoanh mỗi hub cùng tất cả dây nối vào nó: 1 miền. Các hub nối trực tiếp với nhau vẫn chung 1 miền.
+Đếm các dây còn lại (switch–host, switch–switch, switch–router, router–router, router–host): mỗi dây 1 miền.
+Cộng lại.
